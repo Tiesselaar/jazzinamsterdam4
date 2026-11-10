@@ -143,6 +143,8 @@ export default function SubmitForm(
   }
 
   async function handleDelete() {
+    const confirmed = confirm('Are you sure you want to delete this event?')
+    if (!confirmed) return
     if (id === undefined) return
     const { data } = await deleteEvent(supabase, calendar, source, id)
     if (!data) alert('Not authorized')
