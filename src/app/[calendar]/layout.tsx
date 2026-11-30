@@ -5,6 +5,7 @@ import { Analytics } from '@vercel/analytics/next';
 
 import '@/app/globals.css'
 
+// import Fundraiser from '@/components/header/Fundraiser'
 import Menu from '@/components/header/Menu'
 import ModButton from '@/components/header/ModButton'
 import metaPages from '@/components/header/metadata'
@@ -42,6 +43,7 @@ export default async function RootLayout({
         <body>
           <header>
             <ModButton />
+            {/* <Fundraiser /> */}
             <TopMenu />
             <Header calendar={calendar} />
             <Menu host={host} calendar={calendar} />
