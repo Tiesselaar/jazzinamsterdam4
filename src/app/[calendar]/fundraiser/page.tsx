@@ -39,9 +39,12 @@ export default function About() {
             Paypal/credit card
           </a> (also recurring donations)
         </li>
+        <li>
+          bc1q757v33j8xvm4cmd4hgxh22xe2khsw2m90q52lu
+        </li>
       </ul>
       <p>
-        For alternatives, you can also reach out to tieslaarakker@gmail.com.
+        For alternatives, please reach out to tieslaarakker@gmail.com.
       </p>
     </div >
   </>
