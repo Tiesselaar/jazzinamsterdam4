@@ -30,7 +30,7 @@ export default function Menu({ host, calendar }: { host: string, calendar: strin
       }
     </nav>}
 
-    {page == 'about' || page == 'thank-you' ||
+    {page == 'about' || page == 'thank-you' || page == 'fundraiser' ||
       <nav className={styles.calendars}>
         <Link
           href={editLink(calendar)}

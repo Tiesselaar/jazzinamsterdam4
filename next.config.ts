@@ -18,6 +18,7 @@ const customPages = [
   '',
   'submit',
   'about',
+  'fundraiser',
   'thank-you'
 ]
 

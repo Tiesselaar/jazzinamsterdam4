@@ -5,7 +5,7 @@ import { Analytics } from '@vercel/analytics/next';
 
 import '@/app/globals.css'
 
-// import Fundraiser from '@/components/header/Fundraiser'
+import Fundraiser from '@/components/header/Fundraiser'
 import Menu from '@/components/header/Menu'
 import ModButton from '@/components/header/ModButton'
 import metaPages from '@/components/header/metadata'
