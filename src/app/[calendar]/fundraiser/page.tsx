@@ -35,6 +35,11 @@ export default function About() {
           </a>
         </li>
         <li>
+          <a href='https://tikkie.me/pay/foa25jr97h88ve742kq7'>
+            Tikkie
+          </a>
+        </li>
+        <li>
           <a href="https://www.paypal.com/donate/?hosted_button_id=8P6E4X7EU3MCC">
             Paypal/credit card
           </a> (also recurring donations)
