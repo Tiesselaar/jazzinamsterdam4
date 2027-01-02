@@ -30,13 +30,13 @@ export default function About() {
       </p>
       <ul>
         <li>
-          <a href="https://payment-links.mollie.com/payment/xDcHdzpFgbNoUbuWPECkL">
-            Ideal/credit card
+          <a href='https://tikkie.me/pay/foa25jr97h88ve742kq7'>
+            Tikkie
           </a>
         </li>
         <li>
-          <a href='https://tikkie.me/pay/foa25jr97h88ve742kq7'>
-            Tikkie
+          <a href="https://payment-links.mollie.com/payment/xDcHdzpFgbNoUbuWPECkL">
+            Ideal/credit card (via Mollie)
           </a>
         </li>
         <li>
