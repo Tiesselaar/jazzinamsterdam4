@@ -43,7 +43,7 @@ export default async function RootLayout({
         <body>
           <header>
             <ModButton />
-            {/* <Fundraiser /> */}
+            <Fundraiser />
             <TopMenu />
             <Header calendar={calendar} />
             <Menu host={host} calendar={calendar} />
